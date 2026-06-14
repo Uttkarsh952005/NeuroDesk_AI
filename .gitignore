@@ -1,0 +1,31 @@
+# Virtual Environment
+venv/
+env/
+.env
+.venv/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Database
+neurodesk.db
+*.sqlite3
+*.db
+
+# OS Generated
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Output files
+*.txt
+*.md
+!README.md
